@@ -44,7 +44,7 @@
         "@ags-cdk/ags-synthetics-canary": "^3.0.2-alpha.0",
         "aws-sdk": "^2.1358.0",
         "constructs": "^10.0.119",
-        "js-yaml": "^4.0.0",
+        "js-yaml": "^4.1.1",
         "source-map-support": "^0.5.16"
     }
 }
